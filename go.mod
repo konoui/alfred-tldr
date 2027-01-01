@@ -1,6 +1,6 @@
 module github.com/konoui/alfred-tldr
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/golang/mock v1.6.0
@@ -17,6 +17,6 @@ require (
 	github.com/google/go-querystring v1.1.0 // indirect
 	github.com/hashicorp/go-version v1.4.0 // indirect
 	github.com/inconshreveable/mousetrap v1.0.0 // indirect
-	golang.org/x/sync v0.0.0-20210220032951-036812b2e83c // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/sync v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
